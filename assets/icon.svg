@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="131 141 960 960" role="img" aria-labelledby="mch-title">
+  <title id="mch-title">Mythra Chat</title>
+  <defs>
+    <linearGradient id="mch-left" gradientUnits="userSpaceOnUse" x1="210" y1="190" x2="560" y2="980"><stop offset="0" stop-color="#FF9DAE"/><stop offset="0.5" stop-color="#F2607A"/><stop offset="1" stop-color="#D63A5E"/></linearGradient>
+    <linearGradient id="mch-right" gradientUnits="userSpaceOnUse" x1="860" y1="470" x2="1020" y2="800"><stop offset="0" stop-color="#FF8C9E"/><stop offset="1" stop-color="#CC3358"/></linearGradient>
+    <linearGradient id="mch-band" gradientUnits="userSpaceOnUse" x1="856" y1="272" x2="880" y2="460"><stop offset="0" stop-color="#C42C52"/><stop offset="1" stop-color="#8F1A3A"/></linearGradient>
+    <linearGradient id="mch-slab" gradientUnits="userSpaceOnUse" x1="560" y1="540" x2="700" y2="1040"><stop offset="0" stop-color="#A02247"/><stop offset="1" stop-color="#5E0C26"/></linearGradient>
+    <linearGradient id="mch-bubble" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="214"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#FFD9E0"/></linearGradient>
+    <clipPath id="mch-clip-left"><path d="M254.2 186.9L754 480.5A34 34 0 0 1 759.5 535.1L658.6 626A10 10 0 0 1 646.6 627.1L411.6 482.6A6 6 0 0 0 402.5 487.7L402.5 880.8A30 30 0 0 1 357.1 906.6L211.7 820A24 24 0 0 1 200 799.4L200 217.9A36 36 0 0 1 254.2 186.9Z"/></clipPath><clipPath id="mch-clip-right"><path d="M865.7 467.7L1015.8 370A4 4 0 0 1 1022 373.4L1022 781.1A14 14 0 0 1 1015.3 793.1L864.3 885A14 14 0 0 1 843 873.1L843 509.6A50 50 0 0 1 865.7 467.7Z"/></clipPath><clipPath id="mch-clip-band"><path d="M630 406L844.8 276.7A22 22 0 0 1 867.3 276.6L1012.5 362A6 6 0 0 1 1012.7 372.3L747.2 540.6A3 3 0 0 1 743.3 540L630 406Z"/></clipPath>
+    <mask id="mch-mask-left" maskUnits="userSpaceOnUse" x="0" y="0" width="1254" height="1254"><path d="M205 150L860 520L760 560L215 240Z" fill="#fff"/></mask>
+    <mask id="mch-mask-right" maskUnits="userSpaceOnUse" x="0" y="0" width="1254" height="1254"><path d="M830 455L1035 340L1035 378L850 500Z" fill="#fff"/></mask>
+    <mask id="mch-mask-band" maskUnits="userSpaceOnUse" x="0" y="0" width="1254" height="1254"><path d="M590 240H1045V345L885 448H590Z" fill="#fff"/></mask>
+    <filter id="mch-shadow" x="-10%" y="-10%" width="120%" height="125%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#8F1A3A" flood-opacity=".26"/></filter>
+  </defs>
+  <g filter="url(#mch-shadow)">
+    <path d="M630 406L844.8 276.7A22 22 0 0 1 867.3 276.6L1012.5 362A6 6 0 0 1 1012.7 372.3L747.2 540.6A3 3 0 0 1 743.3 540L630 406Z" fill="url(#mch-band)"/>
+    <path d="M630 406L844.8 276.7A22 22 0 0 1 867.3 276.6L1012.5 362A6 6 0 0 1 1012.7 372.3L747.2 540.6A3 3 0 0 1 743.3 540L630 406Z" fill="none" stroke="#F0728C" stroke-opacity=".75" stroke-width="7" clip-path="url(#mch-clip-band)" mask="url(#mch-mask-band)"/>
+    <path d="M511.5 500L768.5 500L768.5 902.6A11 11 0 0 1 763 912.2L553.4 1031.8A28 28 0 0 1 511.5 1007.5L511.5 500Z" fill="url(#mch-slab)"/>
+    <g transform="matrix(1 -0.17 0 1 533 716)">
+      <path d="M48 0H166Q214 0 214 48V114Q214 162 166 162H98L44 201Q26 213 29 193L33 160Q0 151 0 114V48Q0 0 48 0Z" fill="url(#mch-bubble)"/>
+      <circle cx="55" cy="81" r="17" fill="#7E1736"/>
+      <circle cx="107" cy="81" r="17" fill="#7E1736"/>
+      <circle cx="159" cy="81" r="17" fill="#7E1736"/>
+    </g>
+    <path d="M254.2 186.9L754 480.5A34 34 0 0 1 759.5 535.1L658.6 626A10 10 0 0 1 646.6 627.1L411.6 482.6A6 6 0 0 0 402.5 487.7L402.5 880.8A30 30 0 0 1 357.1 906.6L211.7 820A24 24 0 0 1 200 799.4L200 217.9A36 36 0 0 1 254.2 186.9Z" fill="url(#mch-left)"/>
+    <path d="M254.2 186.9L754 480.5A34 34 0 0 1 759.5 535.1L658.6 626A10 10 0 0 1 646.6 627.1L411.6 482.6A6 6 0 0 0 402.5 487.7L402.5 880.8A30 30 0 0 1 357.1 906.6L211.7 820A24 24 0 0 1 200 799.4L200 217.9A36 36 0 0 1 254.2 186.9Z" fill="none" stroke="#FFE1E7" stroke-opacity=".85" stroke-width="7" clip-path="url(#mch-clip-left)" mask="url(#mch-mask-left)"/>
+    <path d="M865.7 467.7L1015.8 370A4 4 0 0 1 1022 373.4L1022 781.1A14 14 0 0 1 1015.3 793.1L864.3 885A14 14 0 0 1 843 873.1L843 509.6A50 50 0 0 1 865.7 467.7Z" fill="url(#mch-right)"/>
+    <path d="M865.7 467.7L1015.8 370A4 4 0 0 1 1022 373.4L1022 781.1A14 14 0 0 1 1015.3 793.1L864.3 885A14 14 0 0 1 843 873.1L843 509.6A50 50 0 0 1 865.7 467.7Z" fill="none" stroke="#FFD3DC" stroke-opacity=".8" stroke-width="7" clip-path="url(#mch-clip-right)" mask="url(#mch-mask-right)"/>
+  </g>
+</svg>
